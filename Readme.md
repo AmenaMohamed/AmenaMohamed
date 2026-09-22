@@ -2,7 +2,7 @@
 
 **⚙️ Mechatronics Engineering Student | 🤖 System Design Enthusiast**
 
-I love bridging the gap between System Archeticture & implementating code. Whether it's Designing UMLs & diagrams  or hands-on solving problems, I enjoy Automizing all tasks and converting it to Autopilot mode.
+I love bridging the gap between System Architecture & implementing code. Whether it's designing UMLs & diagrams or hands-on problem solving, I enjoy automating tasks and converting them to Autopilot mode.
 
 ### 🛠️ What I do:
 - **Robotics & Control:** ROS,Python,C++
